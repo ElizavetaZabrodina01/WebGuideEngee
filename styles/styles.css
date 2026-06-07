@@ -1,0 +1,764 @@
+/* ─── Секция "Стартовые знания" ─── */
+.start-knowledge {
+    margin-top: 80px;
+}
+
+.knowledge-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 18px;
+}
+
+.knowledge-cell {
+    background-color: #e0e0e0;
+    border-radius: 32px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.knowledge-cell:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 32px rgba(24, 78, 119, 0.15);
+}
+
+.knowledge-cell-content {
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    height: 100%;
+    justify-content: space-between;
+}
+
+.knowledge-icon {
+    height: 100px;
+    display: flex;
+    justify-content: center;
+}
+
+.knowledge-text {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.knowledge-image {
+    max-width: 100px;
+    width: 100%;
+}
+
+.knowledge-title {
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 36px;
+    color: #184e77;
+    margin: 0;
+}
+
+.knowledge-desc {
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 26px;
+    color: #184e77;
+    margin: 0;
+    flex-grow: 1;
+}
+
+.knowledge-button {
+    width: 100%;
+    cursor: pointer;
+}
+
+.button-wrapper {
+    background-color: rgb(24, 78, 119);
+    border-radius: 18px;
+    padding: 18px 14px;
+}
+
+.button-text {
+    font-size: 18px;
+    font-weight: 600;
+    color: rgb(224, 224, 224);
+    text-align: center;
+}
+
+
+
+
+/* ─── Лендинг разделов (после авторизации) ─── */
+.sections-landing {
+    margin-top: 80px;
+}
+
+.sections-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    margin-top: 18px;
+}
+
+.section-cell {
+    background-color: #e0e0e0;
+    border-radius: 32px;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.section-cell:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 32px rgba(24, 78, 119, 0.15);
+}
+
+.section-icon {
+    display: flex;
+    justify-content: center;
+}
+
+.section-icon img {
+    width: 80px;
+    height: 80px;
+}
+
+.section-title {
+    font-size: 28px;
+    font-weight: 800;
+    color: #184e77;
+    margin: 0;
+    text-align: center;
+}
+
+.section-subtopics {
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 18px;
+    color: #76757B;
+    text-align: center;
+    flex-grow: 1;
+}
+
+.section-button {
+    width: 100%;
+    cursor: pointer;
+}
+
+/* ─── Модалка разделов: тематические подконтейнеры ─── */
+.section-modal-title {
+    font-size: 32px;
+    font-weight: 800;
+    color: #f2f2f2;
+    margin: 0 0 24px 0;
+    text-align: center;
+}
+
+.topic-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+}
+
+.topic-card {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 18px;
+    padding: 22px 24px;
+}
+
+.topic-name {
+    font-size: 20px;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0 0 10px 0;
+}
+
+.topic-subs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 14px;
+}
+
+.topic-sub {
+    font-size: 12px;
+    font-weight: 600;
+    color: #184e77;
+    background: #e0e0e0;
+    padding: 4px 10px;
+    border-radius: 10px;
+}
+
+.topic-text {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #d0d0d0;
+}
+
+.topic-text code {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 2px 6px;
+    border-radius: 6px;
+    font-family: 'Courier New', monospace;
+    font-size: 14px;
+}
+
+.topic-text pre {
+    background: rgba(0, 0, 0, 0.3);
+    padding: 12px;
+    border-radius: 10px;
+    overflow-x: auto;
+    margin: 10px 0 0 0;
+}
+
+/* Вступительный текст и нижняя кнопка модального раздела */
+.section-modal-intro {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #d0d0d0;
+    margin: 0 0 22px 0;
+    text-align: center;
+}
+
+.section-modal-footer {
+    display: flex;
+    justify-content: center;
+    margin-top: 22px;
+}
+
+/* Нижняя панель карточки: ссылка-кнопка + закладка */
+.topic-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.topic-link-btn {
+    display: inline-block;
+    background-color: #e0e0e0;
+    color: #184e77 !important;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none !important;
+    padding: 10px 18px;
+    border-radius: 14px;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.topic-link-btn:hover {
+    background-color: #ffffff;
+    transform: translateY(-1px);
+    text-decoration: none !important;
+}
+
+.topic-link-btn.big {
+    padding: 14px 28px;
+    font-size: 16px;
+}
+
+/* Кнопка-закладка save/unsave */
+.topic-save-btn {
+    margin-left: auto;
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.topic-save-btn:hover {
+    background: rgba(255, 255, 255, 0.18);
+    transform: scale(1.08);
+}
+
+.topic-save-btn img {
+    width: 20px;
+    height: 20px;
+}
+
+.topic-save-btn.saved {
+    background: #e0e0e0;
+    border-color: #e0e0e0;
+}
+
+.topic-save-btn.saved img {
+    filter: brightness(0) saturate(100%) invert(20%) sepia(40%) saturate(1200%) hue-rotate(170deg);
+}
+
+/* ─── Избранное: длинная кнопка с раскрывающимся хранилищем ─── */
+.favorites-landing {
+    margin-top: 24px;
+}
+
+.favorites-toggle {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #184e77;
+    color: #e0e0e0;
+    border: none;
+    border-radius: 18px;
+    padding: 20px 28px;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: 700;
+    transition: border-radius 0.3s ease, background-color 0.2s ease;
+}
+
+.favorites-toggle:hover {
+    background-color: #1c5a8a;
+}
+
+.favorites-toggle.open {
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.favorites-toggle-label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.favorites-count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 28px;
+    height: 28px;
+    padding: 0 8px;
+    background-color: #e0e0e0;
+    color: #184e77;
+    border-radius: 14px;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.favorites-arrow {
+    font-size: 18px;
+    transition: transform 0.3s ease;
+}
+
+.favorites-toggle.open .favorites-arrow {
+    transform: rotate(180deg);
+}
+
+.favorites-panel {
+    max-height: 0;
+    overflow: hidden;
+    background: rgb(13 52 81);
+    border-radius: 0 0 18px 18px;
+    transition: max-height 0.4s ease;
+}
+
+.favorites-panel.open {
+    max-height: 10000px;
+}
+
+.favorites-inner {
+    padding: 24px 28px 28px;
+}
+
+.favorites-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+.favorites-nav-link {
+    font-size: 13px;
+    font-weight: 700;
+    color: #184e77;
+    background: #e0e0e0;
+    padding: 8px 14px;
+    border-radius: 12px;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+.favorites-nav-link:hover {
+    background: #ffffff;
+}
+
+.favorites-empty {
+    color: #aebdca;
+    font-size: 15px;
+    line-height: 1.6;
+    text-align: center;
+    margin: 0;
+}
+
+.favorites-content:empty {
+    display: none;
+}
+
+/* ─── Мои заметки ─── */
+.notes-landing {
+    margin-top: 24px;
+}
+
+.notes-create-wrap {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+.notes-create-btn {
+    background-color: #e0e0e0;
+    color: #184e77;
+    border: none;
+    border-radius: 16px;
+    padding: 14px 32px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.notes-create-btn:hover {
+    background-color: #ffffff;
+    transform: translateY(-1px);
+}
+
+/* Карточка заметки */
+.note-card-footer {
+    justify-content: flex-end;
+}
+
+.note-edit-btn {
+    background-color: #e0e0e0;
+    color: #184e77;
+    border: none;
+    border-radius: 14px;
+    padding: 10px 22px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.note-edit-btn:hover {
+    background-color: #ffffff;
+    transform: translateY(-1px);
+}
+
+.note-delete-btn {
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.note-delete-btn:hover {
+    background: rgba(255, 90, 90, 0.25);
+    border-color: rgba(255, 120, 120, 0.5);
+    transform: scale(1.08);
+}
+
+.note-delete-btn img {
+    width: 16px;
+    height: 16px;
+}
+
+.note-image {
+    max-width: 100%;
+    border-radius: 12px;
+    margin: 10px 0 0 0;
+    display: block;
+}
+
+/* ─── Модальное окно редактора заметки ─── */
+.note-title-input {
+    width: 100%;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 14px;
+    padding: 14px 16px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.06);
+    outline: none;
+    margin-bottom: 18px;
+}
+
+.note-title-input::placeholder {
+    color: #8fa3b5;
+}
+
+.note-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.note-tool-btn {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #e0e0e0;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    padding: 10px 18px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.note-tool-btn:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.note-blocks {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.note-edit-block {
+    position: relative;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 14px;
+    padding: 14px 44px 14px 14px;
+}
+
+.note-edit-text,
+.note-edit-code {
+    width: 100%;
+    min-height: 70px;
+    border: none;
+    outline: none;
+    resize: vertical;
+    background: transparent;
+    color: #ffffff;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.note-edit-code {
+    font-family: 'Courier New', monospace;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.note-edit-text::placeholder,
+.note-edit-code::placeholder {
+    color: #8fa3b5;
+}
+
+.note-block-remove {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 26px;
+    height: 26px;
+    border: none;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.12);
+    color: #e0e0e0;
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.note-block-remove:hover {
+    background: rgba(255, 90, 90, 0.3);
+}
+
+.note-edit-image-label {
+    display: inline-block;
+    color: #e0e0e0;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 18px;
+    border: 2px dashed rgba(255, 255, 255, 0.25);
+    border-radius: 12px;
+    width: 100%;
+    text-align: center;
+}
+
+.note-edit-image-input {
+    display: block;
+    margin: 10px auto 0;
+    color: #e0e0e0;
+}
+
+.note-edit-image-preview img {
+    max-width: 100%;
+    border-radius: 12px;
+    display: block;
+}
+
+.auth-error {
+    background: #ffe0e0;
+    color: #a00000;
+    padding: 10px 14px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* ─── Модальное окно авторизации ─── */
+.auth-window {
+    max-width: 480px;
+}
+
+.auth-content {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.auth-title {
+    font-size: 28px;
+    font-weight: 800;
+    color: #e0e0e0;
+    margin: 0;
+    text-align: center;
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.auth-input {
+    width: 100%;
+    border: 2px solid #184e77;
+    border-radius: 18px;
+    padding: 18px 14px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #184e77;
+    background-color: #f2f2f2;
+    outline: none;
+}
+
+.auth-input::placeholder {
+    color: #76757B;
+}
+
+.auth-submit {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    border-radius: 18px;
+    background-color: #184e77;
+    padding: 18px 14px;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 600;
+    color: #e0e0e0;
+}
+
+.auth-switch {
+    text-align: center;
+    font-size: 16px;
+    color: #76757B;
+    margin: 0;
+}
+
+.auth-switch a {
+    color: #184e77;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+/* ─── Строка поиска в шапке ─── */
+.search-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #e0e0e0;
+    border-radius: 18px;
+    padding: 10px 16px;
+    max-width: 400px;
+    width: 100%;
+}
+
+.search-icon {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+}
+
+.search-input {
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 18px;
+    font-weight: 500;
+    color: #184e77;
+    width: 100%;
+}
+
+.search-input::placeholder {
+    color: #76757B;
+}
+
+/* ─── Адаптив ─── */
+@media screen and (max-width: 1000px) {
+    .search-container {
+        display: none;
+    }
+
+    .knowledge-grid,
+    .sections-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .modal-window {
+        padding: 32px;
+        max-height: 90vh;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .knowledge-cell-content {
+        padding: 24px;
+    }
+
+    .knowledge-title {
+        font-size: 24px;
+        line-height: 30px;
+    }
+
+    .section-title {
+        font-size: 20px;
+        padding: 18px;
+    }
+
+    .modal-window {
+        padding: 24px;
+    }
+
+    .modal-content .modal-title {
+        font-size: 28px;
+        line-height: 36px;
+    }
+}

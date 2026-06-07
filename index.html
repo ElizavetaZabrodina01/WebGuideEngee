@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>База знаний Engee</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles/styles.css">
+    <link rel="stylesheet" href="./styles/common.css">
+    <link rel="stylesheet" href="./styles/footer.css">
+    <link rel="stylesheet" href="./styles/header.css">
+    <link rel="stylesheet" href="./styles/modal.css">
+    <link rel="stylesheet" href="./javascript.js">
+</head>
+<body>
+    <header class="header">
+        <div class="left-side">
+            <div class="logo-container">
+                <img src="https://static.tildacdn.com/tild3564-3436-4462-a564-633639363938/Engee_logo-05.svg" alt="Лого Engee" class="logo-engee">
+                <div class="logo-text">Engee</div>
+            </div>
+            <ul class="text-container">
+                <li class="left-side-text-item">
+                    <a class="left-side-text-item-link" href="#start-knowledge">Стартовые знания</a>
+                </li>
+                <li class="left-side-text-item auth-only" style="display:none;">
+                    <a class="left-side-text-item-link" href="#sections">Разделы документации</a>
+                </li>
+                <li class="left-side-text-item auth-only" style="display:none;">
+                    <a class="left-side-text-item-link" href="#favorites" id="nav-favorites">Избранное</a>
+                </li>
+                <li class="left-side-text-item auth-only" style="display:none;">
+                    <a class="left-side-text-item-link" href="#notes" id="nav-notes">Мои заметки</a>
+                </li>
+            </ul>
+        </div>
+        <div class="right-side" id="profile-btn">
+            <img src="./icons/user.svg" alt="" class="user-icon">
+        </div>
+
+        <!-- Мобильное меню -->
+        <div class="dropdown">
+            <input type="checkbox" id="menu" class="checkbox">
+            <label for="menu" class="menu"></label>
+            <ul class="menu-list">
+                <li class="menu-item-1">
+                    <div class="left-text">
+                        <a class="item" href="#">Вход</a>
+                    </div>
+                    <div class="right-icon">
+                        <img class="icon-person" src="./icons/user2.svg" alt="">
+                    </div>
+                </li>
+                <li class="menu-item"><a class="item" href="#start-knowledge">Стартовые знания</a></li>
+                <li class="menu-item auth-only" style="display:none;"><a class="item" href="#sections">Разделы документации</a></li>
+                <li class="menu-item auth-only" style="display:none;"><a class="item" href="#favorites">Избранное</a></li>
+                <li class="menu-item-last auth-only" style="display:none;"><a class="item" href="#notes">Мои заметки</a></li>
+            </ul>
+            <div class="for-background"></div>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main>
+        <div class="container">
+            <!-- Блок "Стартовые знания" -->
+            <section class="start-knowledge" id="start-knowledge">
+                <h2 class="heading">Стартовые знания</h2>
+                <div class="knowledge-grid">
+                    <!-- Ячейка 1 -->
+                    <div class="knowledge-cell" data-knowledge="1">
+                        <div class="knowledge-cell-content">
+                            <div class="knowledge-icon">
+                                <img src="./icons/quickstart.svg" alt="" class="knowledge-image">
+                            </div>
+                            <div class="knowledge-text">
+                                <h3 class="knowledge-title">Быстрый старт</h3>
+                                <p class="knowledge-desc">Регистрация и создание первого проекта за 5 минут</p>
+                            </div>
+                            <div class="knowledge-button">
+                                <div class="button-wrapper">
+                                    <div class="button-text">Читать</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Ячейка 2 -->
+                    <div class="knowledge-cell" data-knowledge="2">
+                        <div class="knowledge-cell-content">
+                            <div class="knowledge-icon">
+                                <img src="./icons/variables.svg" alt="" class="knowledge-image">
+                            </div>
+                            <div class="knowledge-text">
+                                <h3 class="knowledge-title">Переменные и типы данных</h3>
+                                <p class="knowledge-desc">Основы Julia: числа, строки, массивы и операции с ними</p>
+                            </div>
+                            <div class="knowledge-button">
+                                <div class="button-wrapper">
+                                    <div class="button-text">Читать</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Ячейка 3 -->
+                    <div class="knowledge-cell" data-knowledge="3">
+                        <div class="knowledge-cell-content">
+                            <div class="knowledge-icon">
+                                <img src="./icons/visualization.svg" alt="" class="knowledge-image">
+                            </div>
+                            <div class="knowledge-text">
+                                <h3 class="knowledge-title">Визуализация данных</h3>
+                                <p class="knowledge-desc">Построение графиков, диаграмм и 3D-моделей в один клик</p>
+                            </div>
+                            <div class="knowledge-button">
+                                <div class="button-wrapper">
+                                    <div class="button-text">Читать</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Ячейка 4 -->
+                    <div class="knowledge-cell" data-knowledge="4">
+                        <div class="knowledge-cell-content">
+                            <div class="knowledge-icon">
+                                <img src="./icons/import.svg" alt="" class="knowledge-image">
+                            </div>
+                            <div class="knowledge-text">
+                                <h3 class="knowledge-title">Импорт данных</h3>
+                                <p class="knowledge-desc">Загрузка CSV, Excel, MAT-файлов и работа с датасетами</p>
+                            </div>
+                            <div class="knowledge-button">
+                                <div class="button-wrapper">
+                                    <div class="button-text">Читать</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Ячейка 5 -->
+                    <div class="knowledge-cell" data-knowledge="5">
+                        <div class="knowledge-cell-content">
+                            <div class="knowledge-icon">
+                                <img src="./icons/modeling.svg" alt="" class="knowledge-image">
+                            </div>
+                            <div class="knowledge-text">
+                                <h3 class="knowledge-title">Блочное моделирование</h3>
+                                <p class="knowledge-desc">Создание систем через интуитивный визуальный редактор</p>
+                            </div>
+                            <div class="knowledge-button">
+                                <div class="button-wrapper">
+                                    <div class="button-text">Читать</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Ячейка 6 -->
+                    <div class="knowledge-cell" data-knowledge="6">
+                        <div class="knowledge-cell-content">
+                            <div class="knowledge-icon">
+                                <img src="./icons/matrix.svg" alt="" class="knowledge-image">
+                            </div>
+                            <div class="knowledge-text">
+                                <h3 class="knowledge-title">Работа с матрицами</h3>
+                                <p class="knowledge-desc">Векторизованные вычисления и линейная алгебра в Julia</p>
+                            </div>
+                            <div class="knowledge-button">
+                                <div class="button-wrapper">
+                                    <div class="button-text">Читать</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Лендинг разделов (виден только после авторизации) -->
+            <section class="sections-landing" id="sections" style="display:none;">
+                <h2 class="heading">Разделы документации</h2>
+                <div class="sections-grid">
+                    <div class="section-cell" data-section="1">
+                        <div class="section-icon"><img src="./icons/quickstart.svg" alt=""></div>
+                        <h3 class="section-title">Учиться и пробовать</h3>
+                        <div class="section-subtopics">Учебные курсы · Готовые примеры · Где спросить совета</div>
+                        <div class="section-button"><div class="button-wrapper"><div class="button-text">Читать</div></div></div>
+                    </div>
+                    <div class="section-cell" data-section="2">
+                        <div class="section-icon"><img src="./icons/user.svg" alt=""></div>
+                        <h3 class="section-title">Знакомство с интерфейсом Engee</h3>
+                        <div class="section-subtopics">Что такое Engee · Отличие от MATLAB/Simulink · Обзор интерфейса</div>
+                        <div class="section-button"><div class="button-wrapper"><div class="button-text">Читать</div></div></div>
+                    </div>
+                    <div class="section-cell" data-section="3">
+                        <div class="section-icon"><img src="./icons/modeling.svg" alt=""></div>
+                        <h3 class="section-title">Моделирование систем</h3>
+                        <div class="section-subtopics">Создание модели · Сохранение и экспорт · Настройки и горячие клавиши</div>
+                        <div class="section-button"><div class="button-wrapper"><div class="button-text">Читать</div></div></div>
+                    </div>
+                    <div class="section-cell" data-section="4">
+                        <div class="section-icon"><img src="./icons/variables.svg" alt=""></div>
+                        <h3 class="section-title">Программирование на Julia</h3>
+                        <div class="section-subtopics">Базовые функции · Распределённые вычисления</div>
+                        <div class="section-button"><div class="button-wrapper"><div class="button-text">Читать</div></div></div>
+                    </div>
+                    <div class="section-cell" data-section="5">
+                        <div class="section-icon"><img src="./icons/quickstart.svg" alt=""></div>
+                        <h3 class="section-title">Библиотека компонентов</h3>
+                        <div class="section-subtopics">Поиск блоков · Добавление на схему · Готовые библиотеки</div>
+                        <div class="section-button"><div class="button-wrapper"><div class="button-text">Читать</div></div></div>
+                    </div>
+                    <div class="section-cell" data-section="6">
+                        <div class="section-icon"><img src="./icons/matrix.svg" alt=""></div>
+                        <h3 class="section-title">Подсистемы (Subsystems)</h3>
+                        <div class="section-subtopics">Атомарная · Действия · Управляемая · Пользовательские</div>
+                        <div class="section-button"><div class="button-wrapper"><div class="button-text">Читать</div></div></div>
+                    </div>
+                    <div class="section-cell" data-section="7">
+                        <div class="section-icon"><img src="./icons/modeling.svg" alt=""></div>
+                        <h3 class="section-title">Физическое моделирование (1D)</h3>
+                        <div class="section-subtopics">Принципы · Этапы построения · Физический компонент · Единицы измерения</div>
+                        <div class="section-button"><div class="button-wrapper"><div class="button-text">Читать</div></div></div>
+                    </div>
+                    <div class="section-cell" data-section="8">
+                        <div class="section-icon"><img src="./icons/variables.svg" alt=""></div>
+                        <h3 class="section-title">Пользовательские функции</h3>
+                        <div class="section-subtopics">C Function · Engee Function · Применение выражения · FMU</div>
+                        <div class="section-button"><div class="button-wrapper"><div class="button-text">Читать</div></div></div>
+                    </div>
+                    <div class="section-cell" data-section="9">
+                        <div class="section-icon"><img src="./icons/visualization.svg" alt=""></div>
+                        <h3 class="section-title">Решатели в Engee</h3>
+                        <div class="section-subtopics">Начало работы · Алгебраическая петля · Локальные решатели</div>
+                        <div class="section-button"><div class="button-wrapper"><div class="button-text">Читать</div></div></div>
+                    </div>
+                    <div class="section-cell" data-section="10">
+                        <div class="section-icon"><img src="./icons/import.svg" alt=""></div>
+                        <h3 class="section-title">Кейсы и практические примеры</h3>
+                        <div class="section-subtopics">Дублирующие датчики · Коробка передач · Стеклоподъёмник · Соленоид · Отопление дома</div>
+                        <div class="section-button"><div class="button-wrapper"><div class="button-text">Читать</div></div></div>
+                    </div>
+                </div>
+
+                <!-- Избранное: длинная кнопка с раскрывающимся локальным хранилищем -->
+                <section class="favorites-landing" id="favorites">
+                    <button class="favorites-toggle" id="favorites-toggle" aria-expanded="false">
+                        <span class="favorites-toggle-label">
+                            Избранное
+                            <span class="favorites-count" id="favorites-count">0</span>
+                        </span>
+                        <span class="favorites-arrow" id="favorites-arrow">▾</span>
+                    </button>
+                    <div class="favorites-panel" id="favorites-panel">
+                        <div class="favorites-inner">
+                            <nav class="favorites-nav" id="favorites-nav"></nav>
+                            <div class="favorites-content topic-grid" id="favorites-content"></div>
+                            <p class="favorites-empty" id="favorites-empty">
+                                Пока ничего не сохранено. Откройте любой раздел документации и нажмите
+                                иконку закладки на блоке, чтобы добавить его в Избранное.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Мои заметки: раскрывающийся блок с локально хранимыми заметками -->
+                <section class="favorites-landing notes-landing" id="notes">
+                    <button class="favorites-toggle" id="notes-toggle" aria-expanded="false">
+                        <span class="favorites-toggle-label">
+                            Мои заметки
+                            <span class="favorites-count" id="notes-count">0</span>
+                        </span>
+                        <span class="favorites-arrow" id="notes-arrow">▾</span>
+                    </button>
+                    <div class="favorites-panel" id="notes-panel">
+                        <div class="favorites-inner">
+                            <div class="notes-create-wrap">
+                                <button class="notes-create-btn" id="notes-create-btn">Создать заметку</button>
+                            </div>
+                            <div class="favorites-content topic-grid" id="notes-content"></div>
+                            <p class="favorites-empty" id="notes-empty">
+                                Заметок пока нет. Нажмите «Создать заметку», чтобы добавить свою первую запись.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Модальное окно (скрыто изначально) -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal-window">
+            <button class="modal-close" id="modal-close">
+                <img src="./icons/close.svg" alt="Закрыть">
+            </button>
+            <div class="modal-content" id="modal-content">
+                <!-- Контент подгружается динамически -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно авторизации (скрыто изначально) -->
+    <div class="modal-overlay" id="auth-overlay">
+        <div class="modal-window auth-window">
+            <button class="modal-close auth-close">
+                <img src="./icons/close.svg" alt="Закрыть">
+            </button>
+            <div class="auth-content">
+                <h2 class="auth-title" id="auth-title">Вход в аккаунт</h2>
+                <div class="auth-error" id="auth-error" style="display:none;"></div>
+                <form class="auth-form" id="auth-form">
+                    <label class="auth-label" id="name-label" style="display:none;">
+                        <input type="text" id="auth-name" placeholder="Имя" class="auth-input">
+                    </label>
+                    <label class="auth-label">
+                        <input type="email" id="auth-email" placeholder="Email" class="auth-input" required>
+                    </label>
+                    <label class="auth-label">
+                        <input type="password" id="auth-password" placeholder="Пароль" class="auth-input" required minlength="4">
+                    </label>
+                    <button type="submit" class="auth-submit">
+                        <span id="auth-submit-text">Войти</span>
+                    </button>
+                </form>
+                <p class="auth-switch">
+                    <span id="auth-switch-text">Нет аккаунта?</span>
+                    <a href="#" id="switch-auth-mode">Зарегистрироваться</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно создания/изменения заметки -->
+    <div class="modal-overlay" id="note-overlay">
+        <div class="modal-window note-window">
+            <button class="modal-close" id="note-close">
+                <img src="./icons/close.svg" alt="Закрыть">
+            </button>
+            <div class="modal-content">
+                <h2 class="section-modal-title" id="note-modal-title">Новая заметка</h2>
+                <input type="text" id="note-title-input" class="note-title-input" placeholder="Название заметки">
+                <div class="note-toolbar">
+                    <button type="button" class="note-tool-btn" data-add="text">+ Текст</button>
+                    <button type="button" class="note-tool-btn" data-add="code">+ Код</button>
+                    <button type="button" class="note-tool-btn" data-add="image">+ Картинка</button>
+                </div>
+                <div class="note-blocks" id="note-blocks"></div>
+                <div class="section-modal-footer">
+                    <button class="topic-link-btn big" id="note-save-btn">Создать</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Футер -->
+    <footer>
+        <div class="container">
+            <div class="footer-info">
+                <div class="info-block1">
+                    <div class="title">
+                        <img src="https://static.tildacdn.com/tild3564-3436-4462-a564-633639363938/Engee_logo-05.svg" alt="">
+                        <div class="text">Engee</div>
+                    </div>
+                    <div class="socials">
+                        <div class="social">
+                            <img src="./icons/telegram.svg" alt="">
+                        </div>
+                        <div class="social">
+                            <img src="./icons/youtube.svg" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="info-block">
+                    <div class="info-1"><a href="#start-knowledge">Стартовые знания</a></div>
+                    <div class="info-2"><a href="#sections">Разделы документации</a></div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./javascript.js"></script>
+</body>
+</html>

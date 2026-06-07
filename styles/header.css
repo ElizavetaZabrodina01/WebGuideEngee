@@ -1,0 +1,238 @@
+.header {
+    width: 100%;
+    max-width: 1000px;
+    margin: 64px auto 0 auto;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 32px;
+    padding: 18px 24px;
+    position: relative;
+    border: 1px solid #184e77;
+}
+
+.header .left-side {
+    display: flex;
+    gap: 41px;
+    align-items: center;
+    width: 100%;
+}
+
+.header .left-side .logo-container {
+    background-color: #e0e0e0;
+    display: flex;
+    gap: 10px;
+    max-width: 145px;
+    width: 100%;
+    justify-content: space-between;
+    border-radius: 32px;
+    padding: 8px 16px;
+}
+
+.header .left-side .logo-container .logo-engee {
+    max-width: 24px;
+    width: 100%;
+}
+
+.header .left-side .logo-container .logo-text {
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 24px;
+    color: #184e77;
+    max-width: 80px;
+    width: 100%;
+}
+
+.header .left-side .text-container {
+    display: flex;
+    flex-direction: row;
+    gap: 22px;
+    align-items: center;
+    max-width: 600px;
+    width: 100%;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.header .left-side .text-container .left-side-text-item .left-side-text-item-link {
+    color: #184e77;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 22px;
+    cursor: pointer;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: opacity 0.2s ease;
+}
+
+.header .left-side .text-container .left-side-text-item .left-side-text-item-link:hover {
+    opacity: 0.7;
+}
+
+.header .right-side {
+    max-width: 56px;
+    background-color: #e0e0e0;
+    border-radius: 16px;
+    padding: 8px 16px;
+    display: flex;
+    align-items: center;
+}
+
+@media screen and (min-width: 1000px) {
+    .header .dropdown {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 1000px) {
+    .header .left-side .text-container {
+        display: none;
+    }
+
+    .header .right-side {
+        display: none;
+    }
+
+    .dropdown {
+        max-width: 56px;
+        width: 100%;
+        height: 40px;
+        align-content: center;
+    }
+
+    .checkbox {
+        position: absolute;
+        visibility: hidden;
+    }
+
+    .menu {
+        z-index: 4;
+        cursor: pointer;
+        display: block;
+        position: relative;
+        max-width: 56px;
+        height: 40px;
+        background: #184e77;
+        padding: 8px 16px;
+        border-radius: 16px;
+    }
+
+    .menu::before,
+    .menu::after {
+        content: '';
+        left: 20px;
+        position: absolute;
+        display: block;
+        width: 16px;
+        height: 2px;
+        border-radius: 10px;
+        background: #e0e0e0;
+    }
+    .menu::before {
+        top: 15px;
+    }
+
+    .menu::after {
+        bottom: 15px;
+        transition: bottom .3s .15s, transform .3s;
+    }
+
+    .checkbox:checked + .menu::before {
+        top: 20px;
+        transform: rotate(45deg);
+        box-shadow: 0 6px 0 rgba(0,0,0,0);
+        transition: box-shadow .15s, top .3s, transform .3s .15s;
+    }
+    .checkbox:checked + .menu::after {
+        bottom: 17.5px;
+        transform: rotate(-45deg);
+        transition: bottom .3s, transform .3s .15s;
+    }
+    .menu-list {
+        top: 0;
+        left: 0;
+        position: absolute;
+        display: flex;
+        flex-direction: column;
+        padding: 112px 18px 24px;
+        margin: 0;
+        background: #e0e0e0;
+        list-style-type: none;
+        transition: .3s;
+        width: 100%;
+        z-index: 3;
+        border-radius: 32px;
+    }
+
+    .menu-list a:hover {
+        color: #e0e0e0;
+    }
+
+    .dropdown :checked ~ ul {
+        display: block; 
+    }
+
+    .dropdown input, .dropdown ul, .dropdown .for-background { 
+        display: none; 
+    }
+
+    .menu-item-1, .menu-item {
+        display: block;
+        padding: 24px 24px;
+        border-bottom: 1px solid #184e77;
+    }
+
+    .menu-item-1 {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 24px 8px 24px 24px;
+    }
+
+    .menu-list .menu-item-1 .right-icon {
+        max-width: 56px;
+        width: 100%;
+        background-color: #184e77;
+        border-radius: 16px;
+        padding: 8px 16px;
+    }
+
+    .menu-list .menu-item-1 .right-icon .icon-person {
+        display: block;
+    }
+
+    .menu-item-last {
+        display: block;
+        padding: 24px 24px;
+    }
+
+    .menu-item:hover {
+        background: rgba(255,255,255,.2)
+    }
+
+    .menu-item .item, 
+    .menu-item-last .item, .menu-item-1 .left-text .item {
+        text-decoration: none;
+        color: #184e77;
+        font-size: 24px;
+        font-weight: 500;
+        line-height: 28px;
+    }
+
+
+    .for-background {
+        content: '';
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(118, 117, 123, 0.7);
+    }
+
+    .dropdown :checked ~ .for-background {
+        display: block;
+        z-index: 2;
+    }
+
+}

@@ -1,0 +1,24 @@
+body {
+    margin: 0;
+    padding: 0 20px;
+    background-color: #f2f2f2;
+}
+
+* {
+    font-family: Manrope;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1000px;
+    width: 100%;
+    margin: 0 auto;
+    margin-top: 80px;
+}
+
+.heading {
+    color: rgb(24, 78, 119);
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 28px;
+}
